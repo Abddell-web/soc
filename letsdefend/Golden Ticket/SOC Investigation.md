@@ -185,5 +185,5 @@ Through this investigation, I improved my understanding of:
 
 **Disclaimer:** This investigation was performed in a simulated LetsDefend environment for educational purposes. The findings are based on the challenge evidence and investigation walkthrough.
 
-**Author:** SOC Analyst Portfolio  
+**Author:** SOC Analyst Portfolio Abddell-web  
 **Status:** Completed
