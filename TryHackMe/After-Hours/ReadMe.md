@@ -212,5 +212,5 @@ These skills are valuable for SOC Analyst Tier 1 responsibilities and provide a 
 
 ---
 
-**Author:** SOC Analyst Portfolio  
+**Author:** SOC Analyst Portfolio Abddell-web
 **Focus:** SOC Analysis | Blue Team | Windows Forensics | Malware Analysis | DFIR
